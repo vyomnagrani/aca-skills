@@ -1,0 +1,5 @@
+# Front Door / Application Gateway / WAF
+- Choose a documented topology, not a generic "put Front Door in front" instruction: [Front Door with Private Link](https://learn.microsoft.com/en-us/azure/container-apps/how-to-integrate-with-azure-front-door), or the [custom VNet/internal environment pattern](https://learn.microsoft.com/en-us/azure/container-apps/front-door-custom-virtual-network-private-link). Fetch the applicable guide for SKU, public access, ingress and private endpoint requirements.
+- Pitfalls: host header mismatch to ACA ingress, health probe path returning non-200, HTTP/2 or websocket support differences, timeouts at the edge vs ingress.
+- For a public-origin design, verify which source IP restrictions ACA actually accepts and where a Front Door instance header is validated. Do not invent native ACA service-tag rules or header enforcement, and do not treat a client-supplied header alone as trusted.
+- Verify default-domain/direct-origin access as well as the edge URL. A working WAF endpoint does not prove that the origin cannot be bypassed. Test only within an approved scope.

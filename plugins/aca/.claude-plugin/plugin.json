@@ -1,0 +1,14 @@
+{
+  "name": "aca",
+  "version": "0.1.0",
+  "author": {
+    "name": "vyomnagrani"
+  },
+  "description": "Deep-dive Azure Container Apps skills built on public information (Microsoft Learn, public GitHub, samples).",
+  "homepage": "https://github.com/vyomnagrani/aca-skills",
+  "repository": "https://github.com/vyomnagrani/aca-skills",
+  "license": "MIT",
+  "skills": [
+    "./skills/"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "aca-skills",
+  "owner": {
+    "name": "vyomnagrani"
+  },
+  "metadata": {
+    "description": "Deep-dive public-information skills for Azure Container Apps",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "aca",
+      "description": "Deep-dive Azure Container Apps skills: troubleshooting, networking, identity, scaling, IaC, jobs, cost, issue triage and more. Public information only.",
+      "source": "./plugins/aca"
+    }
+  ]
+}
